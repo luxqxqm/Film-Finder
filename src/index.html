@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -6,17 +6,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Vanilla App Template</title>
     <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="shortcut icon" href="./public/favicon.svg" type="image/x-icon" />
   </head>
   <body>
-    <load src="./partials/header.html" icon-path="img/sprite.svg#logo" />
-
     <main>
-      <!-- Loads the specified .html file -->
-      <load src="./partials/vite-promo.html" />
-      <load src="./partials/badges.html" />
+      <form class="form">
+        <label for="text">Title</label>
+        <input
+          name="filmName"
+          type="text"
+          id="text"
+          placeholder="Введи назву фільма..."
+        />
+        <input class="submit" type="submit" />
+      </form>
+      <span class="loader"></span>
+      <ul class="filmGallery"></ul>
     </main>
-
-    <load src="./partials/footer.html" />
+    <section class="backdrop">
+      <div class="modal"></div>
+    </section>
 
     <script type="module" src="./main.js"></script>
   </body>
